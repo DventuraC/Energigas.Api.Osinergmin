@@ -42,3 +42,4 @@ La documentación complementaria se mantiene separada de este README:
 - [Arquitectura](docs/arquitectura.md)
 - [Funcionalidad y API](docs/funcionalidad.md)
 - [Requisitos, configuración y operación](docs/requisitos-y-operacion.md)
+- [Datos de prueba (solo desarrollo)](docs/datos-prueba-desarrollo.md)
